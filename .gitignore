@@ -221,3 +221,37 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local synthetic data
+data/*
+!data/.gitkeep
+
+# Security, secrets & environment overrides
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# Local Docker config (contains local DB password) & internal planning docs
+docker-compose.yml
+docker-compose.override.yml
+idea dự án/
+workflow/
+
+# Local AI/ML artifacts, database dumps & OS files
+mlruns/
+models/
+checkpoints/
+*.onnx
+*.pt
+*.pth
+*.safetensors
+*.bak
+*.dump
+logs/
+.DS_Store
+Thumbs.db

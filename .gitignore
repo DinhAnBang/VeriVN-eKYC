@@ -236,11 +236,10 @@ secrets/
 *.p12
 *.pfx
 
-# Local Docker config (contains local DB password) & internal planning docs
+# Local Docker config (contains local DB password) & internal markdown docs
 docker-compose.yml
 docker-compose.override.yml
-idea dự án/
-workflow/
+markdown/
 
 # Local AI/ML artifacts, database dumps & OS files
 mlruns/
